@@ -5,78 +5,24 @@
       "title": "What’s new"
     },
     {
-      "file": "getting-started.html",
-      "title": "Getting Started",
-      "children": [
-        {
-          "file": "installation.html",
-          "title": "Installation"
-        },
-        {
-          "file": "quickstart.html",
-          "title": "Quickstart"
-        },
-        {
-          "file": "core-concepts.html",
-          "title": "Core Concepts"
-        }
-      ]
+      "file": "install.html",
+      "title": "Install"
     },
     {
-      "file": "user-guide.html",
-      "title": "User Guide",
-      "children": [
-        {
-          "file": "panel.html",
-          "title": "The panel",
-          "children": [
-            {
-              "file": "choosing-nodes.html",
-              "title": "Choosing nodes"
-            },
-            {
-              "file": "output.html",
-              "title": "Video and images"
-            }
-          ]
-        },
-        {
-          "file": "tips.html",
-          "title": "Tips & Best Practices"
-        }
-      ]
+      "file": "use.html",
+      "title": "How to use"
     },
     {
-      "file": "troubleshooting.html",
-      "title": "Troubleshooting",
-      "children": [
-        {
-          "file": "reporting-bugs.html",
-          "title": "Reporting bugs"
-        },
-        {
-          "file": "limitations.html",
-          "title": "Limitations and Known Issues"
-        },
-        {
-          "file": "common-issues.html",
-          "title": "Common Issues"
-        }
-      ]
+      "file": "help.html",
+      "title": "Help"
     }
   ],
   "keywords": [
+    "install",
     "main line",
     "branches",
-    "weights",
     "video",
-    "images",
-    "vertical",
-    "theme",
-    "deselect",
-    "big changes",
-    "esc",
-    "blender",
-    "what’s new"
+    "settings",
+    "report a bug"
   ]
 }
