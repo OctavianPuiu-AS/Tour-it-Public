@@ -1,0 +1,82 @@
+{
+  "pages": [
+    {
+      "file": "whats-new.html",
+      "title": "What’s new"
+    },
+    {
+      "file": "getting-started.html",
+      "title": "Getting Started",
+      "children": [
+        {
+          "file": "installation.html",
+          "title": "Installation"
+        },
+        {
+          "file": "quickstart.html",
+          "title": "Quickstart"
+        },
+        {
+          "file": "core-concepts.html",
+          "title": "Core Concepts"
+        }
+      ]
+    },
+    {
+      "file": "user-guide.html",
+      "title": "User Guide",
+      "children": [
+        {
+          "file": "panel.html",
+          "title": "The panel",
+          "children": [
+            {
+              "file": "choosing-nodes.html",
+              "title": "Choosing nodes"
+            },
+            {
+              "file": "output.html",
+              "title": "Video and images"
+            }
+          ]
+        },
+        {
+          "file": "tips.html",
+          "title": "Tips & Best Practices"
+        }
+      ]
+    },
+    {
+      "file": "troubleshooting.html",
+      "title": "Troubleshooting",
+      "children": [
+        {
+          "file": "reporting-bugs.html",
+          "title": "Reporting bugs"
+        },
+        {
+          "file": "limitations.html",
+          "title": "Limitations and Known Issues"
+        },
+        {
+          "file": "common-issues.html",
+          "title": "Common Issues"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "main line",
+    "branches",
+    "weights",
+    "video",
+    "images",
+    "vertical",
+    "theme",
+    "deselect",
+    "big changes",
+    "esc",
+    "blender",
+    "what’s new"
+  ]
+}

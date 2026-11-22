@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Concepts · Tour it</title>
+<meta name="description" content="Tour it docs: Core Concepts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=1">
+</head>
+<body data-version="0.2.0" data-page="core-concepts.html">
+
+<header class="banner">
+  <img class="banner-full" src="../assets/media/banner.png" width="2000" height="315" alt="Tour it — Every node. One walk-through. Node tree videos.">
+  <div class="banner-small" aria-hidden="true">
+    <img src="../assets/media/banner-box.png" width="260" height="245" alt="">
+    <p class="tag">Every node. One walk-through.</p>
+    <p class="cat">node tree videos</p>
+  </div>
+</header>
+
+<div class="frame">
+<aside class="side" id="side" aria-label="Contents"></aside>
+
+<main>
+  <header class="pagehead">
+    <span class="marker" aria-hidden="true"><i></i><b></b></span>
+    <h1>Core Concepts</h1>
+    <span class="live">0.2.0</span>
+  </header>
+  <p class="oldver" id="oldver"></p>
+  <div id="search"></div>
+
+  <section id="main-line" data-keywords="main line, output, links, trunk">
+    <div class="sec"><h2>The main line</h2><span class="rule"></span></div>
+
+    <div class="row">
+      <div class="txt">
+        <p>The main line is the chain of nodes that carries your geometry (or shader, or image) into the output. Tour it finds it by starting at the output and walking back along the links.</p>
+        <p>Where two chains meet, at a Join Geometry, a Boolean or a Switch, it follows the one that does more work. The other becomes a <strong>branch</strong>.</p>
+        <p>Value nodes, like Math, Position or Noise, are not on the main line. They drive the main-line nodes, and they count towards how much those nodes weigh.</p>
+      </div>
+      <div class="pics"><figure class="shot media tall"><video autoplay muted loop playsinline preload="metadata" poster="media/main-line-poster.jpg" aria-label="The main line, from the first node to the output"><source src="media/main-line.mp4" type="video/mp4"></video></figure></div>
+    </div>
+  </section>
+  <section id="weights" data-keywords="weights, heavy, source, light, boolean, set position">
+    <div class="sec"><h2>Weights</h2><span class="rule"></span></div>
+
+    <p>Each node on a chain has a weight, and the heaviest chain wins:</p>
+    <div class="card">
+      <ul>
+        <li><strong>3</strong> — nodes that change the shape: Set Position, Mesh Boolean, Extrude, Subdivide, Instance on Points, Realize Instances, Curve to Mesh, Distribute Points, Delete and Separate Geometry, and the like</li>
+        <li><strong>2</strong> — where geometry starts: primitives (Cube, Grid…), Object Info, Collection Info, Group Input</li>
+        <li><strong>1</strong> — tweaks: Transform, Set Material, Join Geometry, Store Named Attribute…</li>
+        <li><strong>1 to 4</strong> — node groups, by what is inside them</li>
+        <li><strong>+ up to 2</strong> — for the value nodes driving a node: a Set Position fed by twenty Math nodes counts for more than a plain one</li>
+      </ul>
+    </div>
+    <p>So a Cube → Boolean → Extrude chain beats a chain of four Transforms, even though it has fewer nodes.</p>
+  </section>
+  <section id="branches" data-keywords="branches, side chain, join, nested">
+    <div class="sec"><h2>Branches</h2><span class="rule"></span></div>
+
+    <p>A branch is a side chain that joins the main line: a second Cube going into a Join, the cutter of a Boolean. Each branch has its own main line and its own branches, like an outline. In the tour, a branch comes just before the node it joins, heaviest first.</p>
+    <p>Geometry that only feeds a <strong>Raycast</strong>, <strong>Geometry Proximity</strong> or <strong>Sample</strong> node counts as a branch too, ending at that node.</p>
+  </section>
+  <section id="stop" data-keywords="stop, glide, viewer, overview">
+    <div class="sec"><h2>A stop</h2><span class="rule"></span></div>
+
+    <p>For each stop the view glides to the node, waits a moment, lights the node up, then links it to the Viewer so the 3D view shows what that node makes. A video opens and ends on the whole tree.</p>
+  </section>
+
+</main>
+</div>
+
+<footer>
+  <span>Tour it — node tree videos for Blender</span>
+  <a href="https://www.alalongstudio.com/en">Alalong Studio</a>
+</footer>
+
+<script src="../assets/docs.js?v=1"></script>
+</body>
+</html>

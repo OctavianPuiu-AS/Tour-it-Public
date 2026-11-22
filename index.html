@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tour it</title>
+<meta name="description" content="Tour it — node tree videos for Blender. Documentation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/docs.css?v=1">
+</head>
+<body data-root="" data-page="index.html">
+
+<header class="banner">
+  <img class="banner-full" src="assets/media/banner.png" width="2000" height="315" alt="Tour it — Every node. One walk-through. Node tree videos.">
+  <div class="banner-small" aria-hidden="true">
+    <img src="assets/media/banner-box.png" width="260" height="245" alt="">
+    <p class="tag">Every node. One walk-through.</p>
+    <p class="cat">node tree videos</p>
+  </div>
+</header>
+
+<nav class="links" aria-label="Links">
+  <ul>
+    <li><a class="newbtn" href="0.2.0/whats-new.html">What’s new in 0.2.0</a></li>
+    <li><a href="https://discord.gg/5cbYAySgD" target="_blank" rel="noopener">Discord</a></li>
+    <li><a href="https://www.alalongstudio.com/en" target="_blank" rel="noopener">Website</a></li>
+    <li><a href="https://www.instagram.com/octaviaan11/" target="_blank" rel="noopener">Tips &amp; Tricks</a></li>
+    <li><a href="https://www.instagram.com/alalongstudio/" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
+</nav>
+
+<div class="frame">
+<aside class="side" id="side" aria-label="Contents"></aside>
+
+<main>
+  <header class="pagehead">
+    <span class="marker" aria-hidden="true"><i></i><b></b></span>
+    <h1>Tour it docs</h1>
+  </header>
+  <p class="oldver" id="oldver"></p>
+  <div id="search"></div>
+
+  <section id="welcome" data-keywords="intro, thanks, discord, support">
+    <div class="sec"><h2>Welcome!</h2><span class="rule"></span></div>
+
+    <p>Thank you for choosing Tour it. I hope it saves you the hours of screen recording, zooming and cutting that a good node breakdown usually takes.</p>
+    <p>Tour it started with a simple wish: show how a node setup works, node by node, next to what each node does to the model, without filming it by hand. This documentation covers it all, step by step.</p>
+    <figure class="shot media tall"><video autoplay muted loop playsinline preload="metadata" poster="assets/media/intro-poster.jpg" aria-label="A Tour it video: the main line and its branches"><source src="assets/media/intro.mp4" type="video/mp4"></video></figure>
+    <p class="note">Want to keep in touch? Come say hi on our <a href="https://discord.gg/5cbYAySgD" target="_blank" rel="noopener">Discord</a> server. Ask questions, or suggest features.</p>
+  </section>
+  <section id="what" data-keywords="overview, walk-through, video, breakdown">
+    <div class="sec"><h2>What is Tour it?</h2><span class="rule"></span></div>
+
+    <p>Tour it makes a walk-through video of a node tree. Press one button and it glides from node to node along the links, lights up each one and shows what that node makes in the 3D view below. The result is a vertical, horizontal or square video, or one picture per stop, ready to post or to explain your setup.</p>
+    <p>It works in Geometry Nodes, shader and compositor trees, on the tree that is open in the Node Editor.</p>
+  </section>
+  <section id="basics" data-title="Three main things" data-keywords="main line, branches, film, video">
+
+    <p>Tour it does three main things:</p>
+    <ol class="three">
+      <li>
+        <h3>Reads the tree</h3>
+        <p>It finds the main line, the chain that builds your result, by following the links back from the output. Nodes that change the shape count more than small tweaks.</p>
+      </li>
+      <li>
+        <h3>Walks it</h3>
+        <p>Stop by stop, in the order the links run: the main line, and if you like, every branch just before the node it joins.</p>
+      </li>
+      <li>
+        <h3>Films it</h3>
+        <p>The nodes on top, the result below, sharp at 1080 pixels, saved as an MP4 or as pictures.</p>
+      </li>
+    </ol>
+  </section>
+  <section id="disclaimer" data-keywords="limits, editing, recording">
+    <div class="sec"><h2>Disclaimer</h2><span class="rule"></span></div>
+
+    <div class="card">
+      <p>Tour it films the tree you have; it does not change it. To set the right expectations, here’s what it does <strong>not</strong> do.</p>
+      <ul>
+        <li>Not a screen recorder: it only films the Node Editor and the 3D view (or Image Editor)</li>
+        <li>No voice-over, titles or music: add those in your video editor</li>
+        <li>Does not edit, tidy or save your node tree</li>
+      </ul>
+    </div>
+  </section>
+  <section id="versions" data-keywords="blender, compatibility, requirements">
+    <div class="sec"><h2>Supported versions</h2><span class="rule"></span></div>
+
+    <p>Tour it requires <strong>Blender 5.0 or newer</strong>, and is tested against:</p>
+    <div class="versions"><span>5.0</span><span>5.2</span><span>5.3</span></div>
+  </section>
+
+</main>
+</div>
+
+<footer>
+  <span>Tour it — node tree videos for Blender</span>
+  <a href="https://www.alalongstudio.com/en">Alalong Studio</a>
+</footer>
+
+<script src="assets/docs.js?v=1"></script>
+</body>
+</html>
