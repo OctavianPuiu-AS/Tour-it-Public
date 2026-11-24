@@ -1,10 +1,6 @@
 {
   "pages": [
     {
-      "file": "whats-new.html",
-      "title": "What’s new"
-    },
-    {
       "file": "install.html",
       "title": "Install"
     },
