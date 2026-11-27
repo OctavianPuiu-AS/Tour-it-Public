@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Tour it</title>
+<meta name="description" content="Tour it docs: Help.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=1">
+</head>
+<body data-version="0.4.1" data-page="help.html">
+
+<header class="banner">
+  <img class="banner-full" src="../assets/media/banner.png" width="2000" height="315" alt="Tour it — Every node. One walk-through. Node tree videos.">
+  <div class="banner-small" aria-hidden="true">
+    <img src="../assets/media/banner-box.png" width="260" height="245" alt="">
+    <p class="tag">Every node. One walk-through.</p>
+    <p class="cat">node tree videos</p>
+  </div>
+</header>
+
+<div class="frame">
+<aside class="side" id="side" aria-label="Contents"></aside>
+
+<main>
+  <header class="pagehead">
+    <span class="marker" aria-hidden="true"><i></i><b></b></span>
+    <h1>Help</h1>
+    <span class="live">0.4.1</span>
+  </header>
+  <p class="oldver" id="oldver"></p>
+  <div id="search"></div>
+
+  <section id="issues" data-keywords="empty, 3d, no video, hidden, ctrl space, slow, shader">
+    <div class="sec"><h2>Common problems</h2><span class="rule"></span></div>
+
+    <div class="acc">
+      <details open><summary>The 3D half is empty</summary><p>Unhide the object, frame it in the 3D view, and don’t maximise the Node Editor with <kbd>Ctrl Space</kbd>.</p></details>
+      <details><summary>No video yet</summary><p>The video is made in the background after the walk. Wait for the panel to say where it was saved.</p></details>
+      <details><summary>It takes long</summary><p>Every stop rebuilds the result, so heavy trees are slow. Lower <strong>Detail</strong> for fewer stops.</p></details>
+      <details><summary>Detail is greyed out</summary><p>You edited the stops, so the tour uses yours. Press <strong>Reset</strong> (the arrow by the slider) to let Detail choose again.</p></details>
+      <details><summary>Shader trees</summary><p>Each stop wires the node to a temporary output, and the 3D view switches to Material Preview. Your outputs and shading come back when the tour ends.</p></details>
+    </div>
+  </section>
+  <section id="report" data-keywords="report a bug, github, help">
+    <div class="sec"><h2>Report a bug</h2><span class="rule"></span></div>
+
+    <div class="row">
+      <div class="txt">
+        <p>Click the <strong>?</strong> in the Tour it panel header and choose <strong>Report a Bug</strong>. A GitHub issue opens with your versions and settings filled in. Add what happened and, if you can, a screenshot.</p>
+      </div>
+      <div class="pics"><img class="ui" src="media/ui/help.png" alt="The Help menu" width="260" loading="lazy"></div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer>
+  <span>Tour it — node tree videos for Blender</span>
+  <a href="https://www.alalongstudio.com/en">Alalong Studio</a>
+</footer>
+
+<script src="../assets/docs.js?v=1"></script>
+</body>
+</html>
