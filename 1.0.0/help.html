@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Tour it</title>
+<meta name="description" content="Tour it docs: Help.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=4">
+</head>
+<body data-version="1.0.0" data-page="help.html">
+
+<header class="banner">
+  <img class="banner-full" src="../assets/media/banner.png" width="2000" height="315" alt="Tour it — Every node. One walk-through. Node tree videos.">
+  <div class="banner-small" aria-hidden="true">
+    <img src="../assets/media/banner-box.png" width="260" height="245" alt="">
+    <p class="tag">Every node. One walk-through.</p>
+    <p class="cat">node tree videos</p>
+  </div>
+</header>
+
+<div class="frame">
+<aside class="side" id="side" aria-label="Contents"></aside>
+
+<main>
+  <header class="pagehead">
+    <span class="marker" aria-hidden="true"><i></i><b></b></span>
+    <h1>Help</h1>
+    <span class="live">1.0.0</span>
+  </header>
+  <p class="oldver" id="oldver"></p>
+  <div id="search"></div>
+
+  <section id="issues" data-keywords="empty, 3d, no video, hidden, ctrl space, slow, shader">
+    <div class="sec"><h2>Common problems</h2><span class="rule"></span></div>
+
+    <div class="acc">
+      <details open><summary>The 3D half is empty</summary><p>Unhide the object, frame it in the 3D view, and don’t maximise the Node Editor with <kbd>Ctrl Space</kbd>.</p></details>
+      <details><summary>No video yet</summary><p>The video is made in the background after the walk. Wait for the panel to say where it was saved.</p></details>
+      <details><summary>It takes long</summary><p>Every stop rebuilds the result, so heavy trees are slow. Lower <strong>Detail</strong> for fewer stops.</p></details>
+      <details><summary>Detail is greyed out</summary><p>Order is <strong>Custom</strong>, so the tour uses your own stops. Pick another order, or press <strong>Reset</strong> (the arrow by the slider) to delete your stops.</p></details>
+      <details><summary>“GIF needs FFmpeg”</summary><p>Install <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">FFmpeg</a>, or set the path to <code>ffmpeg.exe</code> in Tour it's preferences.</p></details>
+      <details><summary>The video is longer than Length</summary><p>Length is shared out between the stops, each between 0.5 and 10 seconds. With many stops, or a long move between far apart stops, it can come out a little longer. Lower Detail for fewer stops.</p></details>
+      <details><summary>Shader trees</summary><p>Each stop wires the node to a temporary output, and the 3D view switches to Material Preview. Your outputs and shading come back when the tour ends.</p></details>
+    </div>
+  </section>
+  <section id="report" data-keywords="report a bug, github, help">
+    <div class="sec"><h2>Report a bug</h2><span class="rule"></span></div>
+    <div class="row">
+      <div class="txt">
+
+        <p>Click the <strong>?</strong> in the Tour it panel header and choose <strong>Report a Bug</strong>. A GitHub issue opens with your versions and settings filled in. Add what happened and, if you can, a screenshot.</p>
+        <p><strong>Documentation</strong>, in the same menu, opens these pages.</p>
+      </div>
+      <div class="pics"><svg class="ui" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 112" width="220" role="img" aria-label="The Help menu, under the ?" font-size="13" fill="#9E5330">
+<rect x="1.5" y="1.5" width="217" height="109" rx="12" fill="#FCF9F7" stroke="#9E5330" stroke-width="1"/><image href="../assets/media/icons/help.png" x="13" y="17" width="18" height="18"/><text x="40" y="30.5" text-anchor="start" fill="#9E5330">Documentation</text><image href="../assets/media/icons/url.png" x="13" y="45" width="18" height="18"/><text x="40" y="58.5" text-anchor="start" fill="#9E5330">Report a Bug</text><rect x="12" y="73" width="196" height="1" fill="#E3C9B4"/><text x="40" y="96" text-anchor="start" fill="#9E5330">Tour it 1.0.0</text>
+</svg></div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer>
+  <span>Tour it — node tree videos for Blender</span>
+  <a href="https://www.alalongstudio.com/en">Alalong Studio</a>
+</footer>
+
+<script src="../assets/docs.js?v=1"></script>
+</body>
+</html>

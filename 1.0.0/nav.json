@@ -1,0 +1,33 @@
+{
+  "pages": [
+    {
+      "file": "install.html",
+      "title": "Install"
+    },
+    {
+      "file": "use.html",
+      "title": "How to use"
+    },
+    {
+      "file": "help.html",
+      "title": "Help"
+    }
+  ],
+  "keywords": [
+    "install",
+    "presets",
+    "detail",
+    "order",
+    "stops",
+    "edit stops",
+    "highlight",
+    "fps",
+    "gif",
+    "webm",
+    "safe zone",
+    "preview",
+    "theme",
+    "settings",
+    "report a bug"
+  ]
+}
