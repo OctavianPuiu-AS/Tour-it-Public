@@ -18,6 +18,7 @@
     "presets",
     "detail",
     "order",
+    "route",
     "stops",
     "edit stops",
     "highlight",
