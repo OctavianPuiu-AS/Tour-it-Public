@@ -241,5 +241,6 @@ footer { max-width: 1180px; margin: 56px auto 0; padding-top: 16px; border-top: 
 .pair figcaption { text-align: center; font-size: 14px; color: var(--soft); }
 .shot.free { aspect-ratio: auto; }
 .shot.free video { height: auto; object-fit: contain; }
+.inline-demo { max-width: 240px; margin: 4px 0 16px; }
 .pair.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 @media (max-width: 560px) { .pair.trio { grid-template-columns: minmax(0, 1fr); } }
